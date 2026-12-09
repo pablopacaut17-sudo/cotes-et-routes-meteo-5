@@ -2601,25 +2601,309 @@
   ],
   "ZLLL": [
    2000
+  ],
+  "VYLK": [
+   2026
+  ],
+  "ZPLJ": [
+   2022,
+   2021,
+   2020,
+   2019,
+   2017,
+   2016,
+   2015,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "WATL": [
+   2026
+  ],
+  "NFNK": [
+   2023,
+   2022,
+   2021,
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015,
+   2014,
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "WIML": [
+   2026
+  ],
+  "WAMI": [
+   2026
+  ],
+  "ZULB": [
+   2026
+  ],
+  "ZGLG": [
+   2026
+  ],
+  "WAFD": [
+   2026
+  ],
+  "ZBLL": [
+   2026
+  ],
+  "FWKI": [
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "SKNA": [
+   2026
+  ],
+  "WBGJ": [
+   2026
+  ],
+  "AYLM": [
+   2026
+  ],
+  "NVSM": [
+   2026
+  ],
+  "NVSO": [
+   2026
+  ],
+  "ZPLC": [
+   2026
+  ],
+  "ZLLN": [
+   2026
+  ],
+  "YLEO": [
+   2026
+  ],
+  "WAQM": [
+   2026
+  ],
+  "AYKY": [
+   2026
+  ],
+  "NVSG": [
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "SECA": [
+   2014,
+   2013,
+   2012,
+   2011,
+   2007,
+   2000
+  ],
+  "DAUL": [
+   2023,
+   2020
+  ],
+  "WADL": [
+   2010,
+   2006
+  ],
+  "SKLP": [
+   2026
+  ],
+  "ZUPS": [
+   2026
+  ],
+  "NVSL": [
+   2021,
+   2012,
+   2011,
+   2010,
+   2009,
+   2006,
+   2005,
+   2004,
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "EFLP": [
+   2008,
+   2004
+  ],
+  "VLLB": [
+   2010,
+   2000
+  ],
+  "WAQL": [
+   2026
+  ],
+  "SKLG": [
+   2026
+  ],
+  "YLRE": [
+   2026
+  ],
+  "MDLR": [
+   2000
+  ],
+  "OISL": [
+   2003,
+   2002,
+   2001,
+   2000
+  ],
+  "LGLE": [
+   2026
+  ],
+  "SVRS": [
+   2026
+  ],
+  "AYKA": [
+   2026
+  ],
+  "VYLS": [
+   2026
+  ],
+  "SVJC": [
+   2021,
+   2000
+  ],
+  "WIMU": [
+   2026
+  ],
+  "WIMA": [
+   2026
+  ],
+  "YLIS": [
+   2026
+  ],
+  "HLTD": [
+   2026
+  ],
+  "ZMAT": [
+   2026
+  ],
+  "SYLT": [
+   2017,
+   2016,
+   2015,
+   2014,
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2002,
+   2001,
+   2000
+  ],
+  "VALT": [
+   2026
+  ],
+  "VNLK": [
+   2026
+  ],
+  "FYLZ": [
+   2007
+  ],
+  "ZPMS": [
+   2026
+  ],
+  "FLKK": [
+   2012
+  ],
+  "PHLU": [
+   2026
+  ],
+  "WAPF": [
+   2026
+  ],
+  "FLHN": [
+   2012
+  ],
+  "YLTN": [
+   2026
+  ],
+  "EGET": [
+   2026
+  ],
+  "UDSG": [
+   2008,
+   2007,
+   2006,
+   2005,
+   2004,
+   2002,
+   2001,
+   2000
   ]
  },
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 600,
- "aeroports_ranges": 300,
- "aeroports_restants": 79,
- "restants": 79,
- "fichiers": 6446,
- "bulletins": 60954699,
- "taille_mo": 800.9,
+ "aeroports_ranges": 339,
+ "aeroports_restants": 0,
+ "restants": 0,
+ "fichiers": 7388,
+ "bulletins": 68981018,
+ "taille_mo": 902.6,
  "plein": false,
  "sans_donnees": [
   "AGGK",
   "AGKG",
   "AYHK",
   "AYIQ",
+  "AYKA",
   "AYKK",
   "AYKM",
   "AYKV",
+  "AYKY",
+  "AYLM",
   "BGAA",
   "BGMQ",
   "BGPT",
@@ -2631,6 +2915,7 @@
   "EDWJ",
   "EDXB",
   "EDXH",
+  "EGET",
   "EIIM",
   "EIIR",
   "EIMN",
@@ -2649,6 +2934,7 @@
   "HJJJ",
   "HKMK",
   "HLLQ",
+  "HLTD",
   "HRZA",
   "HSKA",
   "HSSK",
@@ -2658,6 +2944,7 @@
   "LGKJ",
   "LGKS",
   "LGKY",
+  "LGLE",
   "LGPL",
   "LGST",
   "LKCS",
@@ -2670,6 +2957,8 @@
   "NFCI",
   "NFNB",
   "NFNO",
+  "NVSM",
+  "NVSO",
   "NZHK",
   "NZKK",
   "NZKT",
@@ -2689,6 +2978,7 @@
   "PAKY",
   "PFKA",
   "PHHN",
+  "PHLU",
   "RCLY",
   "RCYU",
   "RKTH",
@@ -2704,8 +2994,12 @@
   "SBZM",
   "SEII",
   "SKHZ",
+  "SKLG",
+  "SKLP",
+  "SKNA",
   "SNEB",
   "SVIE",
+  "SVRS",
   "SWLB",
   "SWTP",
   "SYKA",
@@ -2729,6 +3023,7 @@
   "UUBA",
   "UUBI",
   "VAKE",
+  "VALT",
   "VCCK",
   "VGJR",
   "VIDX",
@@ -2738,6 +3033,7 @@
   "VNJL",
   "VNJP",
   "VNJS",
+  "VNLK",
   "VNNG",
   "VNST",
   "VRAH",
@@ -2749,22 +3045,34 @@
   "VYKI",
   "VYKP",
   "VYKT",
+  "VYLK",
+  "VYLS",
+  "WAFD",
   "WAGB",
   "WAGF",
   "WAHU",
+  "WAMI",
   "WAOK",
+  "WAPF",
   "WAPM",
   "WAQJ",
+  "WAQL",
+  "WAQM",
   "WARE",
   "WASK",
+  "WATL",
   "WATO",
   "WAWH",
   "WAWP",
   "WAWW",
   "WBGF",
+  "WBGJ",
   "WBKD",
   "WICA",
   "WIJI",
+  "WIMA",
+  "WIML",
+  "WIMU",
   "WIOK",
   "XLMK",
   "YHOO",
@@ -2776,18 +3084,24 @@
   "YKMB",
   "YKOW",
   "YKUB",
+  "YLEO",
   "YLEV",
   "YLHR",
+  "YLIS",
   "YLRD",
+  "YLRE",
   "YLST",
+  "YLTN",
   "ZBHD",
   "ZBHZ",
   "ZBLA",
   "ZBLF",
+  "ZBLL",
   "ZBUL",
   "ZGCJ",
   "ZGHY",
   "ZGHZ",
+  "ZGLG",
   "ZGSG",
   "ZHQQ",
   "ZHSN",
@@ -2796,9 +3110,13 @@
   "ZLHZ",
   "ZLJC",
   "ZLJQ",
+  "ZLLN",
   "ZLQY",
+  "ZMAT",
   "ZMKD",
   "ZPJM",
+  "ZPLC",
+  "ZPMS",
   "ZSGS",
   "ZSGZ",
   "ZSHZ",
@@ -2815,7 +3133,9 @@
   "ZUJZ",
   "ZUKD",
   "ZUKJ",
+  "ZULB",
   "ZUNP",
+  "ZUPS",
   "ZUQJ",
   "ZUSH",
   "ZWCM",
@@ -2836,6 +3156,6 @@
   "ZYJZ",
   "ZYLD"
  ],
- "maj": "2026-12-09 16:12 UTC",
- "etat": "rattrapage en cours"
+ "maj": "2026-12-09 19:03 UTC",
+ "etat": "complet"
 }
