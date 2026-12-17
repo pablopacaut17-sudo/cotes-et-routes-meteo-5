@@ -2891,7 +2891,7 @@
  "restants": 0,
  "fichiers": 7388,
  "bulletins": 68981018,
- "taille_mo": 903.5,
+ "taille_mo": 903.6,
  "plein": false,
  "sans_donnees": [
   "AGGK",
@@ -3156,6 +3156,6 @@
   "ZYJZ",
   "ZYLD"
  ],
- "maj": "2026-12-17 01:38 UTC",
+ "maj": "2026-12-17 03:07 UTC",
  "etat": "complet"
 }
