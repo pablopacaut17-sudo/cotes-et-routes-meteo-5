@@ -2888,10 +2888,10 @@
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 600,
  "aeroports_ranges": 339,
- "aeroports_restants": 134,
- "restants": 134,
- "fichiers": 7592,
- "bulletins": 68981037,
+ "aeroports_restants": 131,
+ "restants": 131,
+ "fichiers": 7595,
+ "bulletins": 68981048,
  "taille_mo": 905.4,
  "plein": false,
  "sans_donnees": [
@@ -3157,6 +3157,6 @@
   "ZYJZ",
   "ZYLD"
  ],
- "maj": "2027-01-01 07:42 UTC",
+ "maj": "2027-01-01 10:20 UTC",
  "etat": "rattrapage en cours"
 }
