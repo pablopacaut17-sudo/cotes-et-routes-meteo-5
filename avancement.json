@@ -17,7 +17,8 @@
    2009,
    2008,
    2007,
-   2006
+   2006,
+   2027
   ],
   "OAHR": [
    2026
@@ -2887,9 +2888,9 @@
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 600,
  "aeroports_ranges": 339,
- "aeroports_restants": 281,
- "restants": 281,
- "fichiers": 7446,
+ "aeroports_restants": 145,
+ "restants": 145,
+ "fichiers": 7581,
  "bulletins": 68981021,
  "taille_mo": 905.4,
  "plein": false,
@@ -3156,6 +3157,6 @@
   "ZYJZ",
   "ZYLD"
  ],
- "maj": "2027-01-01 02:40 UTC",
+ "maj": "2027-01-01 05:11 UTC",
  "etat": "rattrapage en cours"
 }
