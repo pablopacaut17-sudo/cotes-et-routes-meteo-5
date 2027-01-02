@@ -107,7 +107,8 @@
    2004,
    2003,
    2002,
-   2000
+   2000,
+   2027
   ],
   "ZSSH": [
    2026
@@ -2892,9 +2893,9 @@
  "source": "Iowa Environmental Mesonet (Iowa State University), archive ASOS/METAR, accès libre",
  "aeroports_prevus": 600,
  "aeroports_ranges": 339,
- "aeroports_restants": 112,
- "restants": 112,
- "fichiers": 7612,
+ "aeroports_restants": 102,
+ "restants": 102,
+ "fichiers": 7621,
  "bulletins": 68981111,
  "taille_mo": 905.5,
  "plein": false,
@@ -3161,6 +3162,6 @@
   "ZYJZ",
   "ZYLD"
  ],
- "maj": "2027-01-01 23:10 UTC",
+ "maj": "2027-01-02 01:42 UTC",
  "etat": "rattrapage en cours"
 }
